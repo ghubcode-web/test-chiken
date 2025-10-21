@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Tasks</title>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="page-overlay center-block" id="tasks-root">
+      <h1>Tasks</h1>
+      <div id="daily-bonus" class="center-block">
+        <div class="small-note">Daily bonus:</div>
+        <div style="font-size:20px; font-weight:700;"> <span id="daily-amount">50</span> coins</div>
+        <button id="claim-daily" class="big-button">Claim</button>
+        <div id="daily-status" class="small-note"></div>
+      </div>
+    </div>
+  </div>
+
+  <nav id="bottom-nav">
+    <a class="nav-btn" href="index.html">Game</a>
+    <a class="nav-btn active" href="tasks.html">Tasks</a>
+    <a class="nav-btn" href="profile.html">Profile</a>
+  </nav>
+
+  
+
+  <script src="script.js"></script>
+  <script>
+    // initialize wallet and UI on this page
+    Wallet.init();
+    UI.init();
+  </script>
+</body>
+</html>

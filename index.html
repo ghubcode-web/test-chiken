@@ -1,0 +1,69 @@
+<!--(C) 2020 Moses Odhiambo-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://badasstechie.github.io/lib/three/112.1/three.min.js"></script>
+    <script src="https://badasstechie.github.io/lib/three/112.1/BufferGeometryUtils.min.js"></script>
+    <script src="https://badasstechie.github.io/lib/stats/stats.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+</head>
+<body onload = "firstRun()">
+    <div id="score"></div>
+    <div id = "splash">
+        <div id = "title">
+            WHY DID THE CHICKEN<br/>CROSS<br/>THE ROAD?
+        </div>
+        <div id = "loading">
+            <div class = "main letter">LOADING</div>
+            <div class = "period1 letter">.</div>
+            <div class = "period2 letter">.</div>
+            <div class = "period3 letter">.</div>
+        </div>
+        <div id = "instructions">Use the arrow keys to move<br> around</div>
+        <div id = "play">
+            PLAY
+            <button id = "pressPlay" disabled onclick = "init()"></button>
+        </div>
+    </div>
+    <button id="restart" onclick = "init()">Play Again</button>
+
+    <!-- bottom navigation / app shell -->
+    <div id="app-shell">
+        <div id="content-game" class="tab-content active">
+            <!-- game canvas is already appended by three.js renderer -->
+        </div>
+        <div id="content-tasks" class="tab-content">
+            <h2>Tasks</h2>
+            <div id="daily-bonus">
+                <div>Daily bonus: <span id="daily-amount">50</span> coins</div>
+                <button id="claim-daily">Claim</button>
+                <div id="daily-status"></div>
+            </div>
+        </div>
+        <div id="content-profile" class="tab-content">
+            <h2>Profile</h2>
+            <div>Total coins: <span id="profile-coins">0</span></div>
+            <div>Telegram ID: <input id="telegram-id" placeholder="your Telegram id"/></div>
+            <button id="save-profile">Save</button>
+            <button id="share-profile">Share my profile</button>
+            <div id="profile-status"></div>
+        </div>
+
+        <nav id="bottom-nav">
+            <a class="nav-btn active" href="index.html">Game</a>
+            <a class="nav-btn" href="tasks.html">Tasks</a>
+            <a class="nav-btn" href="profile.html">Profile</a>
+        </nav>
+
+        <div id="coin-counter">
+            <div id="coin-icon">💰</div>
+            <div id="coin-count">0</div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
